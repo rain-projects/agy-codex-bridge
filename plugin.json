@@ -1,0 +1,11 @@
+{
+  "name": "agy-codex-bridge",
+  "displayName": "AGY Codex Bridge",
+  "version": "1.2.0",
+  "description": "Local OpenAI Codex CLI bridge for Google Antigravity via MCP App (inline collapsible run cards, Side Pane Codex Inspector, non-killing soft-wait with codex_wait, real-time streaming Markdown logs), plus delegation rules and collaboration skill.",
+  "suggestedPrompts": [
+    "Run a read-only Codex code review on my current uncommitted Git changes",
+    "Ask Codex for an independent second-opinion diagnosis on this bug",
+    "Delegate this bounded coding task to Codex and verify the resulting diff"
+  ]
+}

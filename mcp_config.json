@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agy-codex-bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/codex-mcp-server.mjs"
+      ],
+      "env": {
+        "CODEX_BRIDGE_DATA_DIR": "${PLUGIN_DATA}",
+        "CODEX_BRIDGE_UI_HTML": "${PLUGIN_ROOT}/ui/inspector.html"
+      }
+    }
+  }
+}

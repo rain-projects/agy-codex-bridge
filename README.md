@@ -33,13 +33,13 @@ Because the single-file UI (`ui/inspector.html`) is prebuilt and committed, you 
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/<your-username>/agy-codex-bridge.git "$env:USERPROFILE\.gemini\config\plugins\agy-codex-bridge"
+git clone https://github.com/rain-projects/agy-codex-bridge.git "$env:USERPROFILE\.gemini\config\plugins\agy-codex-bridge"
 ```
 
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/<your-username>/agy-codex-bridge.git ~/.gemini/config/plugins/agy-codex-bridge
+git clone https://github.com/rain-projects/agy-codex-bridge.git ~/.gemini/config/plugins/agy-codex-bridge
 ```
 
 Antigravity discovers new plugins automatically (refresh MCP servers in **MCP Servers** settings or open a new turn if needed).
@@ -56,6 +56,8 @@ Antigravity discovers new plugins automatically (refresh MCP servers in **MCP Se
 | `codex_wait` | Model only (No extra UI card) | Wait up to `wait_sec` (default `120s`) for an in-progress `run_id` to finish without interrupting Codex. |
 | `codex_inspector` | Model + App (`aux_pane` + `global`) | Open the full Codex Inspector history & live monitor dashboard. |
 | `codex_app_list_runs` / `codex_app_get_run` | App only (Hidden from LLM) | Used internally by the MCP App UI for live polling and history browsing. |
+
+> **Logging and `ephemeral`:** Setting `ephemeral: true` tells the Codex CLI not to save its session rollout files. It does **not** disable the bridge’s local Markdown logs or JSON run records. Prompts and outputs can still be recorded locally, so do not use `ephemeral` as a no-logging mode.
 
 ---
 
